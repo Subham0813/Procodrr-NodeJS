@@ -1,0 +1,55 @@
+[
+  {
+    host: "localhost:4000",
+    connection: "keep-alive",
+    "sec-ch-ua-platform": '"Windows"',
+    "user-agent":
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+    accept: "application/json, text/plain, */*",
+    "sec-ch-ua":
+      '"Microsoft Edge";v="143", "Chromium";v="143", "Not A(Brand";v="24"',
+    "sec-ch-ua-mobile": "?0",
+    origin: "http://localhost:5173",
+    "sec-fetch-site": "same-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "empty",
+    referer: "http://localhost:5173/",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9,en-IN;q=0.8",
+  },
+  {
+    host: 'localhost:4000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
+    accept: 'application/json, text/plain, */*',
+    'sec-ch-ua': '"Google Chrome";v="143", "Chromium";v="143", "Not A(Brand";v="24"',
+    'sec-ch-ua-mobile': '?0',
+    origin: 'http://localhost:5173',
+    'sec-fetch-site': 'same-site',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:5173/',
+    'accept-encoding': 'gzip, deflate, br, zstd',
+    'accept-language': 'en-GB,en-US;q=0.9,en;q=0.8',
+    'if-none-match': 'W/"583-ix75GcBUVIIjiCRSrX4x5FQV6hs"'
+  },
+  {
+    host: 'localhost:4000',
+    connection: 'keep-alive',
+    'sec-ch-ua-platform': '"Windows"',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
+    accept: 'application/json, text/plain, */*',
+    'sec-ch-ua': '"Brave";v="143", "Chromium";v="143", "Not A(Brand";v="24"',
+    dnt: '1',
+    'sec-ch-ua-mobile': '?0',
+    'sec-gpc': '1',
+    'accept-language': 'en-US,en;q=0.7',
+    origin: 'http://localhost:5173',
+    'sec-fetch-site': 'same-site',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-dest': 'empty',
+    referer: 'http://localhost:5173/',
+    'accept-encoding': 'gzip, deflate, br, zstd'
+  }
+];
